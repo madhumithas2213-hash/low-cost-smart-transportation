@@ -1,0 +1,118 @@
+.solution-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.solution-visual {
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(20,25,40,0.6) 0%, rgba(10,15,25,0.8) 100%);
+}
+
+.drone-concept {
+  position: relative;
+  width: 120px;
+  height: 80px;
+  animation: hoverDrone 3s ease-in-out infinite;
+  z-index: 2;
+  margin-bottom: 50px;
+}
+
+@keyframes hoverDrone {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.drone-body {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 80px;
+  height: 20px;
+  background: var(--text-main);
+  border-radius: 10px;
+}
+
+.rotor {
+  position: absolute;
+  top: 10px;
+  width: 40px;
+  height: 4px;
+  background: var(--primary);
+  border-radius: 2px;
+  animation: spinRotor 0.1s linear infinite;
+}
+
+.r1 { left: -10px; }
+.r2 { right: -10px; }
+
+@keyframes spinRotor {
+  0% { transform: scaleX(1); }
+  50% { transform: scaleX(0.1); }
+  100% { transform: scaleX(1); }
+}
+
+.payload {
+  position: absolute;
+  top: 50px;
+  left: 35px;
+  width: 50px;
+  height: 40px;
+  background: #f59e0b;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.payload::before, .payload::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 15px;
+  background: rgba(255,255,255,0.5);
+  top: -15px;
+}
+
+.payload::before { left: 10px; }
+.payload::after { right: 10px; }
+
+.terrain-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  z-index: 1;
+}
+
+.solution-list li {
+  padding: 15px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.solution-list li:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+@media (max-width: 992px) {
+  .solution-content {
+    grid-template-columns: 1fr;
+  }
+}

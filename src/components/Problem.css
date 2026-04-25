@@ -1,0 +1,51 @@
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.problem-text {
+  padding: 40px;
+}
+
+.problem-text h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #ffb020;
+}
+
+.problem-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.problem-card {
+  padding: 25px;
+  border-left: 4px solid #ef4444;
+  transition: transform 0.3s ease;
+}
+
+.problem-card:hover {
+  transform: translateX(-10px);
+}
+
+.icon-wrapper {
+  color: #ef4444;
+  margin-bottom: 15px;
+}
+
+.problem-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 992px) {
+  .problem-grid {
+    grid-template-columns: 1fr;
+  }
+}

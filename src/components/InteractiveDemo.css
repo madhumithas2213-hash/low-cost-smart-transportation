@@ -1,0 +1,55 @@
+.demo-page {
+  padding: 100px 5%;
+  min-height: 100vh;
+  position: relative;
+  z-index: 100;
+}
+
+.demo-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.demo-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.demo-section {
+  padding: 40px;
+}
+
+.demo-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+.proximity-box {
+  padding: 60px 20px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+  border: 1px dashed rgba(255,255,255,0.2);
+  text-align: center;
+  position: relative;
+}
+
+.variable-proximity-demo {
+  font-size: 3rem;
+  color: #fff;
+  cursor: default;
+}
+
+.demo-placeholder {
+  padding: 40px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+  border: 1px dashed rgba(255,255,255,0.2);
+  text-align: center;
+  color: var(--text-muted);
+}
